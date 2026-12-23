@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   test:
-    uses: bazel-contrib/.github/.github/workflows/bazel.yaml@v2
+    uses: bazel-contrib/.github/.github/workflows/bazel.yaml@c89d1d27294dd99ae3a7f6cd397ca1d40c2d6247 # v2
     with:
       folders: '[".", "e2e/smoke"]'
 
